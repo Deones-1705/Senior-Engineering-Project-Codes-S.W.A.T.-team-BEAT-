@@ -1,0 +1,20 @@
+# Compiled binaries (if you use Sketch > Export Compiled Binary)
+*.hex
+*.elf
+*.bin
+*.eep
+build/
+
+# Sensitive credentials (Wi-Fi passwords, API keys)
+arduino_secrets.h
+secrets.h
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Backups and temporary files
+*~
+*.bak
+*.tmp
